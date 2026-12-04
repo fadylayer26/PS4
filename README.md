@@ -6,7 +6,7 @@ OrbisARM explores running PS4 userland software on AArch64 hosts through x86-64-
 
 > **Research status:** early Linux/ARM64 porting scaffold. OrbisARM is not yet a complete Linux PS4 emulator and does not currently claim retail-game compatibility on ARM64.
 
-[![CI](https://github.com/fadylayer26/PS4/actions/workflows/ci.yml/badge.svg?branch=orbisarm%2Finitial-port)](https://github.com/fadylayer26/PS4/actions/workflows/ci.yml)
+[![CI](https://github.com/fadylayer26/PS4/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fadylayer26/PS4/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Host](https://img.shields.io/badge/host-Linux%20%2F%20ARM64-brightgreen)](#target-hardware)
 
