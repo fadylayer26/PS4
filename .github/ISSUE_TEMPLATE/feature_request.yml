@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest a scoped porting improvement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed design
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: How should it be tested?
+    validations:
+      required: true

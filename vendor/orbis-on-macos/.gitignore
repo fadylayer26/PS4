@@ -1,0 +1,63 @@
+# Build artifacts
+build/
+build-*/
+out/
+cmake-build-*/
+CMakeUserPresets.json
+
+# Compiled objects / binaries / debug symbols
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dSYM/
+*.dwarf
+
+# macOS
+.DS_Store
+
+# Proprietary / user-supplied game & console assets (never committed)
+games/*
+!games/.gitkeep
+
+# Defense-in-depth: ignore common PS4/Orbis proprietary artifacts anywhere
+*.pkg
+*.prx
+*.sprx
+*.self
+eboot.bin
+sce_sys/
+sce_module/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+
+# Emulator run logs (can reach GBs; regenerated every run, never published)
+flappy_*.txt
+log.txt
+Testing/
+vfs_root/savedata/
+
+# Python bytecode caches
+__pycache__/
+
+# Agent working-memory directories (machine-local session notes)
+.agents/
+.superpowers/
+scripts/tools/
+
+# GUI run logs
+Logs/
+.triage_history.jsonl
+
+# scratch run logs from ps4-runner invocations
+*.log
+*.log
+dump_code_*.bin
+
+# Save data the runtime writes for games (user data, never committed)
+vfs_root/savedata/*
+!vfs_root/savedata/.gitkeep
