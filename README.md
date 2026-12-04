@@ -54,25 +54,25 @@ Read [docs/SAFETY.md](docs/SAFETY.md) before running any script.
 Clone this repository onto the Arch USB filesystem. First inspect the environment; this command is read-only:
 
 ```bash
-bash scripts/preflight.sh
+bash install.sh --check
 ```
 
-Install build tools only after Arch has booted from the removable USB. This changes the **external Arch USB installation** by installing packages with pacman; the script refuses ChromeOS and internal eMMC roots:
+Install build tools only after Arch has booted from the removable USB. This changes the **external Arch USB installation** by installing packages with pacman; the installer refuses ChromeOS and internal eMMC roots:
 
 ```bash
-sudo bash scripts/install-arch-deps.sh
+sudo bash install.sh --deps
 ```
 
 Build and run OrbisARM smoke tests with generated build files under RAM-backed `/run`:
 
 ```bash
-bash scripts/build-tests-ram.sh
+bash install.sh --build-tests
 ```
 
 Run the upstream CPU/JIT tests on native AArch64 Linux:
 
 ```bash
-bash scripts/run-upstream-arm64-tests.sh
+bash install.sh --upstream-cpu
 ```
 
 The upstream CPU/JIT suite is more demanding and may expose host-kernel or W^X differences. A failure is useful diagnostic information; it does not mean ChromeOS is damaged.
