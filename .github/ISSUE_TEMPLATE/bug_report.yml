@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible OrbisARM issue
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Include the exact command and complete error output.
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host and architecture
+      placeholder: Arch Linux ARM / aarch64 / CM1406
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+    validations:
+      required: false

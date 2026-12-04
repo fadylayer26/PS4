@@ -1,0 +1,7 @@
+/build/
+/cmake-build-*/
+/out/
+*.log
+*.core
+games/*
+!games/.gitkeep
